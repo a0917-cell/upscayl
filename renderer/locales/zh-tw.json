@@ -1,0 +1,313 @@
+{
+  "TITLE": "Upscayl",
+  "INTRO": "隆重推出 Upscayl Cloud！",
+  "HEADER": {
+    "GITHUB_BUTTON_TITLE": "到 GitHub 給我們一顆星 😁",
+    "DESCRIPTION": "AI 圖片放大工具"
+  },
+  "FOOTER": {
+    "NEWS_TITLE": "UPSCAYL 消息",
+    "COPYRIGHT": "Copyright ©",
+    "TITLE": "作者：",
+    "LINK_TITLE": "Upscayl 團隊"
+  },
+  "SETTINGS": {
+    "TITLE": "設定",
+    "CHANGE_LANGUAGE": { "TITLE": "變更語言" },
+    "IMAGE_COMPRESSION": {
+      "TITLE": "圖片壓縮",
+      "DESCRIPTION": "PNG 屬於無損壓縮，因此檔案大小不一定會明顯縮小，壓縮值調得太高還可能影響效能。JPG 與 WebP 則屬於有損壓縮。"
+    },
+    "CUSTOM_MODELS": {
+      "TITLE": "新增自訂模型",
+      "BUTTON_FOLDER": "選擇資料夾",
+      "DESCRIPTION": "你可以輕鬆加入自己的模型。詳細說明請見：",
+      "LINK_TITLE": "自訂模型儲存庫"
+    },
+    "CUSTOM_INPUT_RESOLUTION": {
+      "TITLE": "自訂輸出寬度",
+      "RESTART": "需要重新啟動",
+      "DESCRIPTION": "為輸出圖片指定寬度，高度會自動依比例調整。啟用後會覆蓋放大倍率設定。"
+    },
+    "DONATE": {
+      "DESCRIPTION": "如果你喜歡我們做的事 :)",
+      "BUTTON_TITLE": "💎 贊助"
+    },
+    "GPU_ID_INPUT": {
+      "TITLE": "GPU ID",
+      "DESCRIPTION": "詳情請參閱 Upscayl 說明文件。",
+      "ADDITIONAL_DESCRIPTION": "在 Windows 上啟用效能模式可獲得更好的結果。"
+    },
+    "IMAGE_FORMAT": {
+      "TITLE": "儲存圖片格式",
+      "PNG": "PNG",
+      "JPG": "JPG",
+      "WEBP": "WEBP"
+    },
+    "COPY_METADATA": {
+      "TITLE": "複製圖片中繼資料",
+      "DESCRIPTION": "在放大後的圖片中保留原始圖片的中繼資料（EXIF）。",
+      "SUGGEST_JPG_TITLE": "建議變更格式",
+      "SUGGEST_JPG_DESCRIPTION": "為了讓中繼資料在不同系統上有更好的相容性，建議使用 JPG 格式。要變更嗎？",
+      "CHANGE_TO_JPG": "改用 JPG",
+      "KEEP_CURRENT_FORMAT": "保留 {format}"
+    },
+    "IMAGE_SCALE": {
+      "TITLE": "放大倍率",
+      "DESCRIPTION": "超過 4X 的倍率（16X 二次 Upscayl 除外）只會單純縮放圖片，不會使用 AI 放大。",
+      "WARNING": "超過 5X 的倍率在部分裝置上可能造成效能問題！",
+      "ADDITIONAL_WARNING": "這在部分裝置上可能造成效能問題！"
+    },
+    "LOG_AREA": {
+      "ON_COPY": "已複製 ✅",
+      "BUTTON_TITLE": "複製記錄 📋",
+      "NO_LOGS": "沒有可顯示的記錄"
+    },
+    "OVERWRITE_TOGGLE": {
+      "TITLE": "覆寫先前的放大結果",
+      "DESCRIPTION": "啟用後，Upscayl 會重新處理該圖片，而不是直接載入先前的結果。"
+    },
+    "RESET_SETTINGS": {
+      "BUTTON_TITLE": "重設 UPSCAYL",
+      "ALERT": "Upscayl 已重設，請重新啟動應用程式。"
+    },
+    "SAVE_OUTPUT_FOLDER": {
+      "TITLE": "記住輸出資料夾",
+      "DESCRIPTION": "啟用後，下次開啟時仍會沿用這次設定的輸出資料夾。"
+    },
+    "AUTO_UPDATE": {
+      "TITLE": "自動更新 UPSCAYL",
+      "DESCRIPTION": "啟用後，應用程式會檢查是否有新版本並通知你。"
+    },
+    "ENABLE_CONTRIBUTION": {
+      "TITLE": "協助改善 UPSCAYL",
+      "DESCRIPTION": "啟用後，Upscayl 會蒐集匿名使用資料，用於改善介面與功能。"
+    },
+    "THEME": {
+      "TITLE": "UPSCAYL 佈景主題"
+    },
+    "LANGUAGE": {
+      "TITLE": "UPSCAYL 語言"
+    },
+    "CUSTOM_TILE_SIZE": {
+      "TITLE": "自訂圖塊大小",
+      "DESCRIPTION": "指定切割圖片時使用的圖塊大小。減少產生的圖塊數量有助於加快處理速度。"
+    },
+    "TURN_OFF_NOTIFICATIONS": {
+      "TITLE": "關閉通知",
+      "DESCRIPTION": "啟用後，無論成功或失敗，Upscayl 都不會發送系統通知。"
+    },
+    "SUPPORT": {
+      "TITLE": "遇到問題嗎？",
+      "DOCS_BUTTON_TITLE": "🙏 取得協助",
+      "EMAIL_BUTTON_TITLE": "📧 寄信給開發者"
+    },
+    "TTA_MODE": {
+      "TITLE": "TTA 模式",
+      "DESCRIPTION": "啟用測試時增強（TTA）可獲得更好的結果，例如去除瑕疵，但處理時間會變成 8 倍！"
+    },
+    "SYSTEM_INFO": {
+      "TITLE": "系統資訊"
+    }
+  },
+  "APP": {
+    "TITLE": "Upscayl",
+    "BATCH_MODE": {
+      "TITLE": "批次 Upscayl",
+      "DESCRIPTION": "一次處理資料夾中的所有檔案"
+    },
+    "FILE_SELECTION": {
+      "TITLE": "步驟 1",
+      "BATCH_MODE_TYPE": "選擇資料夾",
+      "SINGLE_MODE_TYPE": "選擇圖片"
+    },
+    "MODEL_SELECTION": {
+      "TITLE": "步驟 2",
+      "DESCRIPTION": "選擇 AI 模型",
+      "IMPORTED_CUSTOM_MODELS": "已匯入的自訂模型",
+      "BEFORE": "處理前",
+      "AFTER": "處理後",
+      "ZOOM": "縮放",
+      "MODELS": {
+        "upscayl-standard-4x": {
+          "NAME": "Upscayl 標準",
+          "DESCRIPTION": "適用於大多數圖片。"
+        },
+        "upscayl-lite-4x": {
+          "NAME": "Upscayl 輕量",
+          "DESCRIPTION": "適用於大多數圖片。放大速度快，畫質損失極小。"
+        },
+        "remacri-4x": {
+          "NAME": "Remacri（非商業用途）",
+          "DESCRIPTION": "適用於實景圖片，可增加銳利度與細節。不可用於商業用途。"
+        },
+        "ultramix-balanced-4x": {
+          "NAME": "Ultramix（非商業用途）",
+          "DESCRIPTION": "適用於實景圖片，在銳利度與細節之間取得平衡。"
+        },
+        "ultrasharp-4x": {
+          "NAME": "Ultrasharp（非商業用途）",
+          "DESCRIPTION": "適用於實景圖片，著重於銳利度。"
+        },
+        "digital-art-4x": {
+          "NAME": "數位藝術",
+          "DESCRIPTION": "適用於數位藝術與插畫。"
+        },
+        "high-fidelity-4x": {
+          "NAME": "高擬真",
+          "DESCRIPTION": "適用於各類圖片，著重於寫實細節與平順的紋理。"
+        }
+      }
+    },
+    "DOUBLE_UPSCAYL": {
+      "TITLE": "二次 Upscayl",
+      "DESCRIPTION": "啟用後會對同一張圖片執行兩次 Upscayl。請注意，這會大幅增加處理時間，倍率超過 4X 時還可能造成效能問題。"
+    },
+    "OUTPUT_PATH_SELECTION": {
+      "TITLE": "步驟 3",
+      "MAC_APP_STORE_ALERT": "由於 macOS App Store 的安全性限制，Upscayl 每次啟動時都需要你重新選擇輸出資料夾。\n\n若要避免這個步驟，可以在 Upscayl 的「設定」分頁中永久儲存預設的輸出資料夾。",
+      "NOT_SELECTED": "尚未選擇",
+      "DEFAULT_IMG_PATH": "預設為圖片所在路徑",
+      "DEFAULT_FOLDER_PATH": "預設為資料夾所在路徑",
+      "BUTTON_TITLE": "設定輸出資料夾"
+    },
+    "SCALE_SELECTION": {
+      "TITLE": "步驟 4",
+      "FROM_TITLE": "Upscayl 從 ",
+      "TO_TITLE": " 到 ",
+      "NO_OUTPUT_FOLDER_ALERT": "請先選擇輸出資料夾",
+      "START_BUTTON_TITLE": "Upscayl 🚀",
+      "IN_PROGRESS_BUTTON_TITLE": "Upscayl 處理中 ⏳"
+    },
+    "MORE_OPTIONS_DRAWER": {
+      "RESET_BUTTON_TITLE": "重設圖片",
+      "LENS_VIEW_TITLE": "放大鏡檢視",
+      "SLIDER_VIEW_TITLE": "滑桿檢視",
+      "ZOOM_AMOUNT_TITLE": "縮放倍率",
+      "TOTAL_UPSCAYLS": "Upscayl 總次數",
+      "TOTAL_BATCH_UPSCAYLS": "批次 Upscayl 總次數",
+      "TOTAL_IMAGE_UPSCAYLS": "單張圖片 Upscayl 總次數",
+      "TOTAL_DOUBLE_UPSCAYLS": "二次 Upscayl 總次數",
+      "AVERAGE_UPSCAYL_TIME": "平均 Upscayl 時間",
+      "LAST_UPSCAYL_DURATION": "上次 Upscayl 耗時",
+      "LAST_USED_AT": "上次使用時間"
+    },
+    "PROGRESS_BAR": {
+      "BATCH_UPSCAYL_IN_PROGRESS_TITLE": "批次 Upscayl 進行中：",
+      "IN_PROGRESS_TITLE": "正在施展 Upscayl 魔法……",
+      "STOP_BUTTON_TITLE": "停止"
+    },
+    "RESET_BUTTON_TITLE": "重設",
+    "RIGHT_PANE_INFO": {
+      "SELECT_FOLDER": "選擇資料夾",
+      "SELECT_IMAGE": "選擇圖片",
+      "SELECT_FOLDER_DESCRIPTION": "請確認資料夾中除了 PNG、JPG、JPEG 與 WEBP 圖片之外沒有其他檔案。",
+      "SELECT_IMAGES_DESCRIPTION": "請選擇或拖放 PNG、JPG、JPEG 或 WEBP 圖片。",
+      "PASTE_IMAGE_DESCRIPTION": "按 Ctrl+V 或 ⌘+V 從剪貼簿貼上圖片"
+    },
+    "PROGRESS": {
+      "PROCESSING_TITLE": "正在處理圖片……",
+      "SCALING_CONVERTING_TITLE": "正在縮放並轉換圖片……",
+      "WAIT_TITLE": "請稍候……",
+      "SUCCESS_TITLE": "Upscayl 完成！",
+      "BATCH": {
+        "SELECTED_FOLDER_TITLE": "已選擇的資料夾：",
+        "DONE_TITLE": "全部完成！",
+        "OPEN_UPSCAYLED_FOLDER_TITLE": "開啟輸出資料夾"
+      }
+    },
+    "SLIDER": {
+      "ORIGINAL_TITLE": "原圖",
+      "UPSCAYLED_TITLE": "放大後"
+    },
+    "DIALOG_BOX": {
+      "CLOSE": "關閉"
+    }
+  },
+  "ERRORS": {
+    "GPU_ERROR": {
+      "TITLE": "GPU 錯誤",
+      "DESCRIPTION": "GPU 發生問題，疑難排解請參閱說明文件！（{data}）"
+    },
+    "COPY_ERROR": {
+      "TITLE": "複製錯誤",
+      "DESCRIPTION": ""
+    },
+    "READ_WRITE_ERROR": {
+      "TITLE": "讀寫錯誤",
+      "DESCRIPTION": "請確認路徑正確，且你具備適當的讀寫權限 \n（{data}）"
+    },
+    "TILE_SIZE_ERROR": {
+      "TITLE": "錯誤",
+      "DESCRIPTION": "圖塊大小不正確。請在設定中變更圖塊大小，或設為 0（{data}）"
+    },
+    "EXCEPTION_ERROR": {
+      "TITLE": "例外狀況錯誤",
+      "DESCRIPTION": "Upscayl 發生錯誤，可能是 upscayl 執行檔未能正確執行指令。請查看記錄以取得更多資訊，也可以到 Upscayl 的 GitHub 儲存庫發問題回報以尋求協助。"
+    },
+    "GENERIC_ERROR": {
+      "TITLE": "錯誤"
+    },
+    "NO_OUTPUT_FOLDER_ERROR": {
+      "TITLE": "設定輸出資料夾",
+      "DESCRIPTION": "請先選擇輸出資料夾"
+    },
+    "INVALID_IMAGE_ERROR": {
+      "TITLE": "無效的圖片",
+      "DESCRIPTION": "請選擇或貼上副檔名有效的圖片，例如 PNG、JPG、JPEG、JFIF 或 WEBP。",
+      "ADDITIONAL_DESCRIPTION": "請拖放一張圖片",
+      "CLIPBOARD_DESCRIPTION": "剪貼簿中找不到可貼上的圖片檔！"
+    },
+    "NO_IMAGE_ERROR": {
+      "TITLE": "尚未選擇圖片",
+      "DESCRIPTION": "請選擇要放大的圖片"
+    },
+    "METADATA_ERROR": {
+      "TITLE": "中繼資料複製錯誤",
+      "DESCRIPTION": "無法將原始圖片的中繼資料複製到產生的圖片。（{data}）"
+    },
+    "OPEN_DOCS_TITLE": "開啟說明文件",
+    "OPEN_DOCS_BUTTON_TITLE": "疑難排解"
+  },
+  "WARNING": {
+    "GENERIC_WARNING": {
+      "TITLE": "警告"
+    },
+    "METADATA_FORMAT": {
+      "TITLE": "中繼資料警告",
+      "DESCRIPTION": "在部分系統上，JPG 以外的格式可能看不到中繼資料。必要時請改用專門的工具檢視。"
+    }
+  },
+  "UPSCAYL_CLOUD": {
+    "COMING_SOON": "即將推出！",
+    "CATCHY_PHRASE_1": "不再有錯誤、硬體問題、畫質妥協，也不用漫長等待！",
+    "CATCHY_PHRASE_2": "🌐 隨時、隨地、任何裝置都能 Upscayl\n☁️ 不需要顯示卡或其他硬體\n👩 人臉強化\n🦋 10 種以上模型任你挑選\n🏎 比 Upscayl 桌面版快 5 倍\n🎞 影片放大\n💰 可商業使用\n😴 睡覺時也能 Upscayl",
+    "ALREADY_REGISTERED_ALERT": "謝謝你，{name}！你的電子郵件似乎已經登記過了 :D 如果不是這樣，請再試一次。",
+    "ADD_SUCCESS": "感謝你加入候補名單！Upscayl Cloud 準備好時我們會通知你。",
+    "INCORRECT_FIELDS_ALERT": "請正確填寫所有欄位。",
+    "JOIN_WAITLIST": "加入候補名單",
+    "DONT_SHOW_AGAIN": "不要再顯示"
+  },
+  "ONBOARDING_DIALOG": {
+    "NEXT_BUTTON_TITLE": "下一步",
+    "BACK_BUTTON_TITLE": "上一步",
+    "GET_STARTED_BUTTON_TITLE": "開始使用",
+    "SETTINGS_NOTE": "這些設定之後隨時可以變更。",
+    "STEP_1": {
+      "TITLE": "歡迎使用 Upscayl 🎉",
+      "DESCRIPTION": "只要幾個簡單步驟就能上手。"
+    },
+    "STEP_2": {
+      "TITLE": "選擇你的偏好設定 🎨",
+      "DESCRIPTION": "設定初始選項。"
+    },
+    "STEP_3": {
+      "TITLE": "Upscayl 該怎麼用？🚀",
+      "DESCRIPTION": "觀看這段短片，了解新功能。"
+    },
+    "STEP_4": {
+      "TITLE": "一切就緒！🎉",
+      "DESCRIPTION": "你已經可以開始用 Upscayl 放大圖片了！"
+    }
+  }
+}
